@@ -1,4 +1,4 @@
- Here are simple instructions on how to install Docker on a typical Linux distribution. These steps cover the installation of Docker Community Edition (CE), which is suitable for most use cases:
+>Here are simple instructions on how to install Docker on a typical Linux distribution. These steps cover the installation of Docker Community Edition >(CE), which is suitable for most use cases:
 > 
 > 1. **Update Your Package List:**
 >    Open a terminal and update your package list to ensure you have the latest information about available packages. You can use the following command:
